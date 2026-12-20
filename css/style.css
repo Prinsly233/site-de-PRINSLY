@@ -127,7 +127,7 @@ input:focus, select:focus, textarea:focus {
 button {
     margin-top: 15px;
     background-color: #C0531E;
-    color: white;
+    color: rgb(255, 255, 255);
     border: none;
     padding: 10px 25px;
     border-radius: 5px;
@@ -136,7 +136,7 @@ button {
 }
 
 button:hover {
-    background-color: #0E4D2F;
+    background-color: #4d0e48;
 }
 
 /* 7. Sur les petits écrans (téléphones) */
